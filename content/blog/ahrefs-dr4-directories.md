@@ -6,7 +6,7 @@ date: 2026-11-06
 hubs: dofollow, free-dofollow, launch-sites
 ---
 
-On November 5, Ahrefs published a preview of DR4, a new Domain Rating model. It replaces the current one, DR3, on December 1, 2026. Two things change:
+On November 5, Ahrefs published a preview of DR4, a new Domain Rating model. It replaced the previous one, DR3, on December 1, 2026. Two things change:
 
 1. **Subdomains get their own rating.** Before, `tools.example.org` had the same DR as `example.org`. Now it's rated on its own links.
 2. **Fewer sites count.** The pool of domains whose links affect DR is about half what it was, around 132 million. Links from sites outside that pool stop adding to anyone's DR.

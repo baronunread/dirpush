@@ -478,7 +478,7 @@ await Bun.write(join(OUT, "directories/index.html"), page(
   </table>
   <p id="empty" class="empty" hidden>Nothing matches. <button type="button" class="link-arrow" id="reset2">Clear the filters</button></p>
   </div>
-  <p class="note">DR is <a href="https://ahrefs.com/">Ahrefs</a> Domain Rating on DR4, the model that replaces DR3 on December 1, 2026 (0 to 100, higher is stronger)${drAsOf ? `, measured ${drAsOf}` : ""}. <a href="/blog/ahrefs-dr4-directories/">What DR4 did to directories</a>. Link types are re-measured monthly.</p>
+  <p class="note">DR is <a href="https://ahrefs.com/">Ahrefs</a> Domain Rating on DR4, the model that replaced DR3 on December 1, 2026 (0 to 100, higher is stronger)${drAsOf ? `, measured ${drAsOf}` : ""}. <a href="/blog/ahrefs-dr4-directories/">What DR4 did to directories</a>. Link types are re-measured monthly.</p>
 </section>`,
   {
     jsonld: [

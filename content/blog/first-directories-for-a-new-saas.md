@@ -8,7 +8,7 @@ hubs: free-dofollow, launch-sites, no-account
 
 You've launched, and the domain has no links. Here's the order we'd submit in, using measurements from the 514 directories we track. The goal is the most value for the fewest forms: followed links first, then pages that rank for your name, then launch traffic.
 
-Links were measured between late September and early November 2026. DR is Ahrefs Domain Rating on DR4, the model that replaces DR3 on December 1, 2026, measured November 6. Many directories lost a lot of DR in the switch; [here's what changed](/blog/ahrefs-dr4-directories/).
+Links were measured between late September and early November 2026. DR is Ahrefs Domain Rating on DR4, the model that replaced DR3 on December 1, 2026, measured November 6. Many directories lost a lot of DR in the switch; [here's what changed](/blog/ahrefs-dr4-directories/).
 
 ## 1. Free, dofollow, no account (one afternoon)
 

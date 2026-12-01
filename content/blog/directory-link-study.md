@@ -19,7 +19,7 @@ For each directory we found real listing pages, products other people had submit
 - **7** are GitHub "awesome" lists. GitHub adds `nofollow` to every link in a README, so those are nofollow by rule.
 - **3** couldn't be measured: one shows no listing pages, one hides them behind a bot check, one doesn't link out with a normal link.
 
-We also checked whether listing pages carry a `noindex` tag, which keeps them out of search results and makes the link worthless for ranking either way. For 507 directories we have an Ahrefs Domain Rating (DR), on DR4, the model that replaces DR3 on December 1, 2026, measured November 6. The link measurements ran from September 27 to November 3, 2026.
+We also checked whether listing pages carry a `noindex` tag, which keeps them out of search results and makes the link worthless for ranking either way. For 507 directories we have an Ahrefs Domain Rating (DR), on DR4, the model that replaced DR3 on December 1, 2026, measured November 6. The link measurements ran from September 27 to November 3, 2026.
 
 ## The numbers
 
