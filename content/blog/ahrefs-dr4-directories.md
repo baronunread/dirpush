@@ -1,6 +1,6 @@
 ---
-title: Ahrefs DR4 and startup directories: the median went from 42 to 35, not 23
-description: We measured 372 startup, SaaS and AI directories on Ahrefs' DR3, on the November DR4 preview and on DR4 as it went live on December 1. The preview looked like a crash for launch boards. The final model is much milder.
+title: Ahrefs DR4 and startup directories: the median went from 42 to 35 by December 1
+description: We measured 372 startup, SaaS and AI directories on Ahrefs' DR3, on the November DR4 preview and on DR4 again on December 1. The preview looked like a crash for launch boards. The December readings are much milder.
 h1: What Ahrefs DR4 did to startup directories
 date: 2026-11-06
 updated: 2026-12-01
@@ -12,7 +12,7 @@ On November 5, Ahrefs published a preview of DR4, a new Domain Rating model. It 
 1. **Subdomains get their own rating.** Before, `tools.example.org` had the same DR as `example.org`. Now it's rated on its own links.
 2. **Fewer sites count.** The pool of domains whose links affect DR is about half what it was, around 132 million. Links from sites outside that pool stop adding to anyone's DR.
 
-We track 514 directories and had DR3 readings for 372 of them. We measured all of them on the DR4 preview the day after the announcement, and again on December 1, when DR4 went live. The two DR4 readings are far apart, so this post shows all three.
+We track 514 directories and had DR3 readings for 372 of them. We measured all of them on the DR4 preview the day after the announcement, and again on December 1, the day DR4 was due to replace DR3. The two DR4 readings are far apart, so this post shows all three. Ahrefs may still be adjusting the model, and we'll keep measuring.
 
 ## The short version
 
@@ -24,19 +24,19 @@ We track 514 directories and had DR3 readings for 372 of them. We measured all o
 | Directories under DR 10 | 55 | 139 | 87 |
 | Followed, indexed links with DR 50 or more | 84 | 31 | 63 |
 
-On the final model, 291 of the 372 directories went down from DR3, but only 26 of them by 20 points or more. On the preview it was 150. 28 stayed the same and 53 went up.
+On December 1, 291 of the 372 directories went down from DR3, but only 26 of them by 20 points or more. On the preview it was 150. 28 stayed the same and 53 went up.
 
-If you read our first version of this post, or anyone else's preview numbers: most of the drop they showed didn't happen.
+If you read our first version of this post, or anyone else's preview numbers: most of the drop they showed isn't there in the December readings.
 
 ## Launch boards fell hardest in the preview, then mostly recovered
 
-| Kind of directory | Directories | Median DR3 | DR4 preview | DR4 |
+| Kind (median DR) | Count | DR3 | DR4 preview | DR4 |
 |---|---|---|---|---|
 | Listing directories | 266 | 40.5 | 26 | 34 |
 | Launch boards | 95 | 44 | 11 | 36 |
 | MCP registries | 8 | 59 | 40 | 43 |
 
-A launch board ranks new products by day or week. In the preview their median fell from 44 to 11, further than any other kind of directory. On the final model they're 8 points under DR3, about the same as plain listing directories.
+A launch board ranks new products by day or week. In the preview their median fell from 44 to 11, further than any other kind of directory. On December 1 they were 8 points under DR3, about the same as plain listing directories.
 
 Some examples:
 
@@ -50,13 +50,13 @@ Some examples:
 | [LetsLaunch](/directories/letslaunch/) | 51 | 1 | 46 |
 | [LaunchAF](/directories/launchaf/) | 52 | 0 | 47 |
 
-The big boards hardly moved in either reading: [Product Hunt](/directories/product-hunt/) is 92, [TinyLaunch](/directories/tinylaunch/) went from 74 to 72 (52 in the preview) and [Microlaunch](/directories/microlaunch/) from 64 to 54.
+The biggest board didn't move: [Product Hunt](/directories/product-hunt/) is 92. [TinyLaunch](/directories/tinylaunch/) dropped to 52 in the preview and is back at 72 (74 on DR3); [Microlaunch](/directories/microlaunch/) went from 64 to 49 in the preview and 54 now.
 
 ## The big sites barely moved
 
 Of the 15 directories that had DR 80 or more, 12 lost fewer than 10 points: [SourceForge](/directories/sourceforge/) 93 to 92, [Indie Hackers](/directories/indiehackers/) 82 to 80, [AlternativeTo](/directories/alternativeto/) 81 to 81. [SaaSHub](/directories/saashub/) went from 80 to 81 and [TrustRadius](/directories/trustradius/) from 85 to 86.
 
-The middle moved most. Directories that started between 50 and 70 went from a median of 59 to 55 (34 in the preview). Those that started at 70 or more went from 76 to 72 (60 in the preview).
+In the preview the middle moved most: directories that started between 50 and 70 fell from a median of 59 to 34, those at 70 or more from 76 to 60. On December 1 both groups were 4 points down: 59 to 55 and 76 to 72.
 
 ## Subdomains are rated on their own
 
@@ -87,9 +87,9 @@ These serve a followed link on the listings we read, their listing pages are ind
 | [Website Rating](/directories/website-rating/) | 79 | 74 | Any website |
 | [PeerPush](/directories/peerpush/) | 76 | 77 | Startups, SaaS and AI tools |
 | [There's An AI For That](/directories/theresanaiforthat/) | 75 | 77 | AI tools |
-| [Good AI Tools](/directories/goodaitools/) | 73 | 75 | AI tools |
 | [Smithery](/directories/smithery/) | 72 | - | MCP servers |
 | [TinyLaunch](/directories/tinylaunch/) | 72 | 74 | Launches |
+| [Spotsaas](/directories/spotsaas/) | 70 | 66 | SaaS |
 
 A dash means we added the directory after our last DR3 run.
 
@@ -97,7 +97,7 @@ Most of these are places where your product would be listed anyway because it be
 
 ## What this means if you're submitting
 
-- **Don't act on preview numbers.** The November preview cut launch boards to a median of 11; the live model has them at 36. If you dropped directories from your list because of the preview, look again.
+- **Don't act on preview numbers.** The November preview cut launch boards to a median of 11; on December 1 they were at 36. If you dropped directories from your list because of the preview, look again.
 - **Your own DR probably moved on December 1.** Compare DR4 to DR4, not to your old DR3 numbers. dirpush keeps the two apart for that reason.
 - **Fewer directories, chosen better.** The case for submitting to 300 launch boards was already weak, and most directories still lost some DR. Twenty directories in your category, with real visitors and followed links, are worth more.
 - **DR was always Ahrefs' estimate.** Google doesn't use it. Ahrefs says DR4 matches Google rankings better than DR3 did; we haven't tested that. The link type and whether listing pages are indexed matter more than any third-party score, and you can see both on every [directory page](/directories/).

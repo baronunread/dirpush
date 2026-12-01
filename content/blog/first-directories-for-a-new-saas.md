@@ -33,7 +33,7 @@ Skip the ones that don't fit your product. A design-tools directory won't list a
 
 Next, the directories where people look for your kind of product. These usually want an account, but the audience fits.
 
-- **AI tools:** [PeerPush](/directories/peerpush/) (DR 76), [There's An AI For That](/directories/theresanaiforthat/) (75) and [Good AI Tools](/directories/goodaitools/) (73) serve followed links on the listings we read. [All AI tool directories](/directories/ai-tools/).
+- **AI tools:** [PeerPush](/directories/peerpush/) (DR 76) and [There's An AI For That](/directories/theresanaiforthat/) (75) serve followed links on the listings we read. [All AI tool directories](/directories/ai-tools/).
 - **Developer tools:** [StackShare](/directories/stackshare/) (79, free), [LibHunt](/directories/libhunt/) (57), [SaaSHammer](/directories/saashammer/) (31). [All developer tool directories](/directories/developer-tools/).
 - **MCP servers:** [Docker MCP Catalog](/directories/docker-mcp-catalog/) (DR 91), [Cursor Marketplace](/directories/cursor-marketplace/) (86) and [Smithery](/directories/smithery/) (72) are free and dofollow, and kept their DR under DR4. The [Official MCP Registry](/directories/official-mcp-registry/) is worth it even though its links can't be measured: clients read from it. [All MCP registries](/directories/mcp-registries/).
 - **Open source:** [OpenSourceAlternative.to](/directories/opensourcealternative-to/), [LibHunt](/directories/libhunt/). [All open-source directories](/directories/open-source/).
