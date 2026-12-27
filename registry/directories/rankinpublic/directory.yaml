@@ -1,7 +1,7 @@
 id: rankinpublic
 name: RankInPublic
 website: https://rankinpublic.xyz/
-submission_url: https://rankinpublic.xyz/launch
+submission_url: https://rankinpublic.xyz/agents
 cost:
   classification: FREEMIUM
   notes: "Standard tournament launch $0; Premium $29. Premium guarantees tournament entry, skips the waitlist, and includes a DR55 dofollow backlink."
@@ -11,7 +11,7 @@ audience:
   - products
   - indie-makers
 authentication:
-  required: true
+  required: false
   signup_allowed: true
   methods:
     - google
@@ -21,7 +21,8 @@ submission:
   conditions:
     - Free Standard launch has a waitlist and requires a qualifying round
     - Free-tier DR55 dofollow backlink is only for top-three tournament results
-    - Submission fields are hidden until Google sign-in
+    - Keyless Agent API available at POST https://rankinpublic.xyz/api/agent/submit (no account or API key required; docs at https://rankinpublic.xyz/llms.txt)
+    - Free permanent DR 55 dofollow available via homepage badge OR public social media mention
 autofetch:
   supported: false
   expected: []
